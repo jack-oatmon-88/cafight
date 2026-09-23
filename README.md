@@ -25,7 +25,7 @@ FOLDER LAYOUT (create these if they don't exist):
 SETUP (run once)
 ════════════════════════════════════════════════════════════════
 
-  cd C:\Users\hp\OneDrive\documents\mycelia\cafight
+  C:\mycelia\cafight
   python -m venv cafight_data\hrv_env
   cafight_data\hrv_env\Scripts\activate
   pip install wfdb numpy scipy matplotlib antropy nolds
